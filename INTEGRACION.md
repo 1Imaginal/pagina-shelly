@@ -10,7 +10,7 @@ Los estilos del menú están en `styles.css`. La marca se muestra en minúsculas
 
 ## Correo real
 
-CONTACT usa FormSubmit con destino a **sofialeampudia@gmail.com**. Desde el sitio servido por HTTP/HTTPS, hacer el primer envío y activar el formulario con el enlace que FormSubmit envía a esa cuenta. Hasta completar esa activación, no se garantiza la recepción de mensajes. Revisar spam. No abrir el formulario con `file://`.
+CONTACT usa FormSubmit con destino a **shellysarfati@gmail.com**. Desde el sitio servido por HTTP/HTTPS, hacer el primer envío y activar el formulario con el enlace que FormSubmit envía a esa cuenta. Hasta completar esa activación, no se garantiza la recepción de mensajes. Revisar spam. No abrir el formulario con `file://`.
 
 El estado `Sent` aparece sólo si el servicio devuelve éxito; confirma aceptación por el servicio, no recepción final en Gmail. Las fallas de red/servicio muestran error y conservan los campos. No se enviaron mensajes de prueba durante el desarrollo. El servicio externo procesa nombre, email y mensaje. Documentación: https://formsubmit.co/ y https://formsubmit.co/ajax-documentation
 
@@ -26,3 +26,5 @@ Instagram muestra `shellysarfatti`, como se pidió, y enlaza a la URL proporcion
 
 No se publicó el repositorio ni se modificó el HOME de los compañeros.
 
+
+El correo de los footers permite elegir Gmail, Outlook o la aplicación de correo del dispositivo, con Shelly como destinataria. Lo implementan `js/email-links.js` y `css/email-links.css`, cargados en HOME, PRESS, CONTACT y CV/BIO. No envía automáticamente: abre la redacción del mensaje. Sin JavaScript se conserva el enlace `mailto:`.

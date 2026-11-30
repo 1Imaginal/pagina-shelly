@@ -369,9 +369,10 @@ a { color: inherit; text-decoration: none; }
     margin-top: var(--espacio-titulo);
 }
 
+/* La foto ya no se queda fija: debajo vienen los videos de "More about me"
+   (components/more-about-me) y la foto los taparía al hacer scroll. */
 .bio__foto {
-    position: sticky;
-    top: var(--tope-fijo);
+    position: relative;
     aspect-ratio: 4 / 5;
     background: var(--color-placeholder);
     overflow: hidden;
