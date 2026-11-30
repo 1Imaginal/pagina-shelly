@@ -1,0 +1,50 @@
+/* Componente independiente. No cambia el menú ni los estilos de otras secciones.
+   Dentro del grid .bio del HOME, ocupa una fila completa. */
+.bio-more {
+  grid-column: 1 / -1;
+  min-width: 0;
+  color: var(--color-tinta, #1d1d1b);
+}
+.bio-more__videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 40px); }
+.bio-more__item { min-width: 0; }
+.bio-more__link { display: block; color: inherit; text-decoration: none; }
+.bio-more__cover { aspect-ratio: 8 / 9; overflow: hidden; background: var(--color-placeholder, #efefec); }
+.bio-more__cover img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.bio-more__video-title { text-align: center; margin: 20px 0 0; font-family: var(--fuente-titulos, 'Newsreader', Georgia, serif); font-size: clamp(22px, 2.2vw, 28px); font-weight: 400; line-height: 1.25; letter-spacing: -.015em; }
+.bio-more__link:hover .bio-more__video-title { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.bio-more__link:focus-visible { outline: 2px solid #4d6a4a; outline-offset: 6px; }
+.bio-more [hidden] { display: none !important; }
+@media (max-width: 640px) {
+  .bio-more__videos { grid-template-columns: 1fr; gap: 36px; max-width: 360px; margin-inline: auto; }
+}
+
+/* Personal writing, following the videos within the same CV/Bio section. */
+.bio-more__reflections {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 72px);
+  margin-top: clamp(40px, 6vw, 72px);
+  padding-top: clamp(28px, 4vw, 48px);
+  border-top: 1px solid var(--color-linea, rgba(29,29,27,.14));
+}
+.bio-more__reflection {
+  margin: 0;
+  min-width: 0;
+  font-family: var(--fuente-titulos, 'Newsreader', Georgia, serif);
+  font-size: clamp(20px, 1.8vw, 23px);
+  font-weight: 400;
+  line-height: 1.6;
+}
+.bio-more__reflection p { margin: 0; text-align: justify; text-align-last: start; hyphens: auto; overflow-wrap: break-word; }
+.bio-more__reflection p + p { margin-top: 1em; }
+@media (max-width: 640px) {
+  .bio-more__reflections { grid-template-columns: 1fr; }
+}
+
+.bio-more__writing { display: grid; align-self: center; gap: clamp(32px, 4vw, 56px); min-width: 0; }
+.bio-more__portrait { margin: 0; min-width: 0; }
+.bio-more__portrait img { display: block; width: 100%; height: auto; }
+@media (max-width: 800px) { .bio-more__reflections { grid-template-columns: 1fr; } .bio-more__portrait { width: min(100%, 480px); justify-self: center; } }
+
+.bio-more__reflection + .bio-more__reflection { padding-top: clamp(28px, 3vw, 40px); border-top: 1px solid var(--color-linea, rgba(29,29,27,.14)); }

@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>More about me — Shelly Sarfati · Preview</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="components/more-about-me/more-about-me.css"><style>
+:root{--color-fondo:#fbfbf9;--color-tinta:#1d1d1b;--color-gris:#6b6862;--color-linea:rgba(29,29,27,.14);--fuente-titulos:'Newsreader',Georgia,serif;--fuente-texto:'Archivo',Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--color-fondo);color:var(--color-tinta);font-family:var(--fuente-texto);font-size:16px;line-height:1.6}header.preview-header{padding:22px clamp(16px,4vw,56px);border-bottom:1px solid var(--color-linea);display:flex;justify-content:space-between;gap:20px}.preview-brand{font-family:var(--fuente-titulos);font-size:24px}.preview-note{font-size:12px;color:var(--color-gris)}main{max-width:1200px;margin:auto;padding:60px clamp(16px,4vw,56px)}.preview-bio-top{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}h2{font-family:var(--fuente-titulos);font-size:48px;font-weight:400;margin:0}p.preview-bio-copy{max-width:680px;margin:24px 0 32px;font-size:18px}.preview-more{display:inline-block;border:1px solid var(--color-tinta);border-radius:99px;padding:10px 24px;margin:0 0 48px;text-decoration:none;color:inherit;font-size:14px}.idioma{display:flex;gap:6px;flex-shrink:0}.idioma button{font:inherit;font-size:14px;border:1px solid transparent;border-radius:99px;background:none;padding:9px 14px;cursor:pointer;color:var(--color-gris)}.idioma button[aria-pressed=true]{border-color:var(--color-tinta);color:var(--color-tinta)}[hidden]{display:none!important}.preview-next{padding-top:64px;margin-top:64px;border-top:1px solid var(--color-linea)}
+</style></head><body><header class="preview-header"><span class="preview-brand">Shelly Sarfati</span><span class="preview-note">Vista previa · Componente para el HOME</span></header><main><section class="bio" id="bio"><div class="preview-bio-top"><h2>CV / Bio</h2><div class="idioma" role="group" aria-label="CV/Bio language"><button type="button" data-idioma="en" aria-pressed="true">English</button><button type="button" data-idioma="es" aria-pressed="false">Español</button></div></div><p class="preview-bio-copy"><span data-texto="en">Shelly Sarfati (Mexico City) is a visual artist whose work explores identity, symbiosis, and cultural insertion.</span><span data-texto="es" hidden>Shelly Sarfati (Ciudad de México) es una artista visual cuya obra explora la identidad, la simbiosis y la inserción cultural.</span></p><a class="preview-more" href="cv.html"><span data-texto="en">See more</span><span data-texto="es" hidden>Ver más</span></a><!-- Insertar DENTRO de <section class="bio" id="bio">, después de .bio__foto
+     y ANTES del </section>. Reutiliza el selector de idioma del HOME. -->
+<div class="bio-more">
+  <ul class="bio-more__videos">
+    <li class="bio-more__item">
+      <a class="bio-more__link" href="https://www.instagram.com/p/DC7CU00RHDC/" target="_blank" rel="noopener noreferrer">
+        <div class="bio-more__cover"><img src="components/more-about-me/images/who-i-am-closeup.png" width="663" height="747" loading="lazy" decoding="async" alt="Shelly Sarfati — Instagram"></div>
+        <h3 class="bio-more__video-title">
+          <span data-texto="en" lang="en">Who am I, and where do I come from?</span>
+          <span data-texto="es" lang="es" hidden>¿Quién soy y de dónde vengo?</span>
+        </h3>
+      </a>
+    </li>
+    <li class="bio-more__item">
+      <a class="bio-more__link" href="https://www.instagram.com/p/DC7EUxsxlgU/" target="_blank" rel="noopener noreferrer">
+        <div class="bio-more__cover"><img src="components/more-about-me/images/what-inspires-me-closeup.png" width="598" height="672" loading="lazy" decoding="async" alt="Shelly Sarfati — Instagram"></div>
+        <h3 class="bio-more__video-title">
+          <span data-texto="en" lang="en">What inspires me?</span>
+          <span data-texto="es" lang="es" hidden>¿Qué me inspira?</span>
+        </h3>
+      </a>
+    </li>
+    <li class="bio-more__item">
+      <a class="bio-more__link" href="https://www.instagram.com/p/DC7FG0Cxyie/" target="_blank" rel="noopener noreferrer">
+        <div class="bio-more__cover"><img src="components/more-about-me/images/creative-blocks-closeup.png" width="712" height="803" loading="lazy" decoding="async" alt="Shelly Sarfati — Instagram"></div>
+        <h3 class="bio-more__video-title">
+          <span data-texto="en" lang="en">About my creative blocks</span>
+          <span data-texto="es" lang="es" hidden>Sobre mis bloqueos creativos</span>
+        </h3>
+      </a>
+    </li>
+  </ul>
+
+  <div class="bio-more__reflections">
+    <div class="bio-more__writing">
+    <blockquote class="bio-more__reflection">
+      <div data-texto="es" lang="es" hidden>
+        <p>A veces, el silencio es más elocuente que las palabras. En su quietud, la naturaleza nos enseña la sabiduría de encontrar el refugio en nuestro interior, resistiendo el ruido exterior y permitiendo que la esencia se mantenga intacta.</p>
+        <p>En mi obra, busco capturar ese espacio interno donde todo se calma y lo esencial emerge en su forma más pura.</p>
+      </div>
+      <div data-texto="en" lang="en">
+        <p>Sometimes, silence is more eloquent than words. In its stillness, nature teaches us the wisdom of finding refuge within ourselves, resisting outside noise and allowing our essence to remain intact.</p>
+        <p>In my work, I seek to capture that inner space where everything grows quiet and what is essential emerges in its purest form.</p>
+      </div>
+    </blockquote>
+    <blockquote class="bio-more__reflection">
+      <div data-texto="es" lang="es" hidden>
+        <p>En mi obra, encuentro un puente entre mis raíces culturales y mi historia familiar.</p>
+        <p>Cada pincelada es un diálogo entre el pasado que me sostiene y el presente que construyo.</p>
+      </div>
+      <div data-texto="en" lang="en">
+        <p>In my work, I find a bridge between my cultural roots and my family history.</p>
+        <p>Each brushstroke is a dialogue between the past that sustains me and the present I am building.</p>
+      </div>
+    </blockquote>
+    </div>
+
+    <figure class="bio-more__portrait">
+      <img src="components/more-about-me/images/shelly-reflections-hd.jpg" width="3072" height="4096" loading="lazy" decoding="async" alt="Shelly Sarfati sosteniendo una de sus obras en un patio con vegetación">
+    </figure>
+  </div>
+</div>
+</section><section class="preview-next"><h2>Heme aquí</h2><p class="preview-note">Aquí continúan los carruseles del HOME.</p></section></main><script>
+// Same data-idioma / data-texto contract used by the current HOME.
+document.querySelectorAll('.idioma button').forEach(button=>button.addEventListener('click',()=>{const language=button.dataset.idioma;document.querySelectorAll('.idioma button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.idioma===language)));document.querySelectorAll('[data-texto]').forEach(el=>{el.hidden=el.dataset.texto!==language});document.documentElement.lang=language}));
+</script></body></html>
